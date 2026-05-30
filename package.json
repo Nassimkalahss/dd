@@ -1,0 +1,29 @@
+export default function Home(){
+return (
+<main style={{padding:"40px"}}>
+<h1 style={{color:"#00E5FF"}}>Wave Secure AntiCheat</h1>
+<p>Advanced FiveM Protection</p>
+
+<h2>Features</h2>
+<ul>
+<li>Real-time cheat detection</li>
+<li>Lua executor detection</li>
+<li>Trigger protection</li>
+<li>HWID tracking</li>
+<li>Ban management</li>
+<li>Discord logging</li>
+</ul>
+
+<h2>Pricing</h2>
+<p>Starter • Professional • Enterprise</p>
+
+<h2>Dashboard Preview</h2>
+<p>Live detections, analytics and ban management.</p>
+
+<h2>FAQ</h2>
+<p>Compatibility, installation, support and updates.</p>
+
+<h2>Contact</h2>
+<p>Add your Discord invite here.</p>
+</main>
+)}
